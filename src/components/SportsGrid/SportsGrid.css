@@ -1,0 +1,77 @@
+/* ===============================
+   SPORTS SECTION
+   =============================== */
+
+.sports-section {
+  width: 100%;
+  padding: 80px clamp(24px, 6vw, 120px);
+  background: #fff;
+}
+
+/* Heading */
+.sports-heading {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 32px;
+  color: #111;
+}
+
+/* Grid */
+.sports-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+/* Card */
+.sports-card {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  aspect-ratio: 3 / 4; /* 👈 SAME HEIGHT FOR ALL */
+}
+
+/* Image */
+.sports-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+/* Overlay */
+.sports-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.6),
+    rgba(0, 0, 0, 0.1)
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+/* Hover */
+.sports-card:hover img {
+  transform: scale(1.08);
+}
+
+.sports-card:hover::after {
+  opacity: 1;
+}
+
+/* Label */
+.sports-label {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  z-index: 2;
+
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #fff;
+}

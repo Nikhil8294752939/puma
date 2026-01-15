@@ -1,0 +1,42 @@
+/* ===============================
+   FEATURE TEXT SECTION (PUMA STYLE)
+   =============================== */
+
+.feature-text {
+  width: 100%;
+  background-color: #ffffff;
+  color: #111111;
+
+  text-align: center;
+
+  padding: 96px 24px 100px;
+}
+
+/* Top small heading */
+.feature-top {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 28px;
+  text-transform: uppercase;
+}
+
+/* Main bold heading */
+.feature-main {
+  font-size: clamp(36px, 6vw, 56px);
+  font-weight: 900;
+  letter-spacing: -1px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+/* Sub text */
+.feature-sub {
+  font-size: 16px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.feature-sub span {
+  color: #6c5ce7; /* Nitro™ accent */
+}

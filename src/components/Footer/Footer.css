@@ -1,0 +1,167 @@
+/* ===============================
+   FOOTER BASE
+   =============================== */
+
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 80px clamp(24px, 6vw, 120px) 40px;
+  font-size: 14px;
+}
+
+/* ===============================
+   TOP GRID
+   =============================== */
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.2fr 1.2fr 1.2fr 1fr;
+  gap: 40px;
+}
+
+.footer-col h4 {
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+  opacity: 0.85;
+  cursor: pointer;
+}
+
+.footer-col ul li:hover {
+  opacity: 1;
+}
+
+/* ===============================
+   SOCIALS & APPS
+   =============================== */
+
+.footer-socials {
+  display: flex;
+  gap: 16px;
+  font-size: 18px;
+  margin-bottom: 32px;
+}
+
+.footer-socials svg {
+  cursor: pointer;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+}
+
+.footer-socials svg:hover {
+  opacity: 1;
+}
+
+.explore-title {
+  margin-top: 32px;
+}
+
+.footer-apps {
+  display: flex;
+  gap: 16px;
+}
+
+.app-box {
+  border: 1px solid #555;
+  padding: 16px 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+/* ===============================
+   DIVIDER
+   =============================== */
+
+.footer-divider {
+  height: 1px;
+  background: #333;
+  margin: 60px 0 30px;
+}
+
+/* ===============================
+   BOTTOM BAR
+   =============================== */
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+
+  /* IMPORTANT: allow wrap for country + copyright,
+     but NOT for payment icons */
+  flex-wrap: wrap;
+}
+
+/* ===============================
+   PAYMENT METHODS (FIXED)
+   =============================== */
+
+.footer-payments {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  /* 🔥 KEY FIX */
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  overflow-x: auto;
+
+  scrollbar-width: none; /* Firefox */
+}
+
+.footer-payments::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+
+.footer-payments img {
+  height: 26px;
+  width: auto;
+
+  background: #fff;
+  padding: 6px 8px;
+  border-radius: 6px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===============================
+   COUNTRY SELECTOR
+   =============================== */
+
+.footer-country {
+  border: 1px solid #555;
+  padding: 12px 20px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* ===============================
+   COPYRIGHT
+   =============================== */
+
+.footer-copy {
+  text-align: right;
+  font-size: 12px;
+  opacity: 0.8;
+  line-height: 1.6;
+}
+
+.footer-copy span {
+  text-decoration: underline;
+  cursor: pointer;
+}
